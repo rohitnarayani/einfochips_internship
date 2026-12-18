@@ -1,0 +1,19 @@
+Linux is powerful
+
+Linux is powerful
+Linux is powerful
+
+
+Linux is powerful
+	class Main{
+			public static void main(String []args){
+
+			}
+	}
+
+My name is rohit
+My name is rohit
+total 12K
+-rw-rw-r-- 1 rohit rohit  34 Oct 26 08:22 join.txt
+-rw-rw-r-- 1 rohit rohit 175 Oct 26 08:31 listing.txt
+-rw-rw-r-- 1 rohit rohit 141 Oct 26 08:19 notes.txt

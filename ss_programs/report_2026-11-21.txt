@@ -1,0 +1,108 @@
+======================================
+       SYSTEM HEALTH REPORT
+======================================
+Date: Saturday 21 November 2026 02:58:13 PM IST
+
+CPU Usage:
+%Cpu(s):  0.0 us,  3.1 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       872Mi       2.0Gi        37Mi       965Mi       2.7Gi
+Swap:          2.1Gi          0B       2.1Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.3M  385M   1% /run
+/dev/sda3        20G   16G  2.8G  85% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           387M  108K  387M   1% /run/user/1000
+/dev/sr0        155M  155M     0 100% /media/rohit/CDROM
+
+System Uptime:
+up 8 minutes
+
+======================================
+======================================
+       SYSTEM HEALTH REPORT
+======================================
+Date: Saturday 21 November 2026 03:00:09 PM IST
+
+CPU Usage:
+%Cpu(s):  3.0 us,  3.0 sy,  0.0 ni, 93.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       876Mi       2.0Gi        37Mi       965Mi       2.7Gi
+Swap:          2.1Gi          0B       2.1Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.3M  385M   1% /run
+/dev/sda3        20G   16G  2.8G  85% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           387M  108K  387M   1% /run/user/1000
+/dev/sr0        155M  155M     0 100% /media/rohit/CDROM
+
+System Uptime:
+up 10 minutes
+
+======================================
+======================================
+       SYSTEM HEALTH REPORT
+======================================
+Date: Saturday 21 November 2026 03:02:41 PM IST
+
+CPU Usage:
+%Cpu(s):  3.0 us,  3.0 sy,  0.0 ni, 93.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       877Mi       2.0Gi        37Mi       965Mi       2.7Gi
+Swap:          2.1Gi          0B       2.1Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.3M  385M   1% /run
+/dev/sda3        20G   16G  2.8G  85% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           387M  108K  387M   1% /run/user/1000
+/dev/sr0        155M  155M     0 100% /media/rohit/CDROM
+
+System Uptime:
+up 13 minutes
+
+======================================
+======================================
+       SYSTEM HEALTH REPORT
+======================================
+Date: Saturday 21 November 2026 03:02:43 PM IST
+
+CPU Usage:
+%Cpu(s):  3.0 us,  3.0 sy,  0.0 ni, 93.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       878Mi       2.0Gi        37Mi       965Mi       2.7Gi
+Swap:          2.1Gi          0B       2.1Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.3M  385M   1% /run
+/dev/sda3        20G   16G  2.8G  85% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           387M  108K  387M   1% /run/user/1000
+/dev/sr0        155M  155M     0 100% /media/rohit/CDROM
+
+System Uptime:
+up 13 minutes
+
+======================================

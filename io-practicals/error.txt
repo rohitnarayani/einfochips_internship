@@ -1,0 +1,2 @@
+ls: cannot access '/wrong-path': No such file or directory
+cat: unknown.txt: No such file or directory

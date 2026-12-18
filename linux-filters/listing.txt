@@ -1,0 +1,4 @@
+total 12
+-rw-rw-r-- 1 rohit rohit 162 Oct 21 22:15 app.log
+-rw-rw-r-- 1 rohit rohit 105 Oct 21 22:15 employees.csv
+-rw-rw-r-- 1 rohit rohit  60 Oct 21 22:14 students.txt

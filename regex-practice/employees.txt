@@ -1,0 +1,6 @@
+101 Rohit Developer 25000
+102 Rahul Tester 30000
+103 Raj Manager 50000
+104 Amit Developer 28000
+105 Priya Tester 32000
+106 Rakesh Developer 35000

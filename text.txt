@@ -1,0 +1,23 @@
+This
+is a 
+text file
+and i will
+use it
+to test 
+head
+command
+ok
+bye
+take care
+Hello
+world
+display
+java
+python
+programming
+trust
+loyalty
+time
+priority
+option
+alone

@@ -1,0 +1,6 @@
+INFO Application started
+ERROR Database connection failed
+INFO User logged in
+WARNING Disk space is low
+ERROR Database connection failed
+INFO Application stopped

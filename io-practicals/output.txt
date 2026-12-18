@@ -1,0 +1,4 @@
+ls: cannot access '/Document': No such file or directory
+.:
+error.txt
+output.txt

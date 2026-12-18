@@ -1,0 +1,19 @@
+Ubuntu is powerful
+
+
+Let's do some changes
+:x will save and quit
+Let's see
+Ubuntu is powerful
+	class Main{
+			public static void main(String []args){
+
+			}
+	}
+
+My name is king
+My name is king
+total 12K
+-rw-rw-r-- 1 king king  34 Oct 26 08:22 join.txt
+-rw-rw-r-- 1 king king 175 Oct 26 08:31 listing.txt
+-rw-rw-r-- 1 king king 141 Oct 26 08:19 notes.txt
